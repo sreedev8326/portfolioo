@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Original anime-inspired cyberpunk cybersecurity workstation illustration">
+  <defs>
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070914" />
+      <stop offset="55%" stop-color="#111735" />
+      <stop offset="100%" stop-color="#1a1236" />
+    </linearGradient>
+    <radialGradient id="cityGlow" cx="55%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#22d3ee" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#070914" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="screenCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1d2e" />
+      <stop offset="100%" stop-color="#102a43" />
+    </linearGradient>
+    <linearGradient id="hoodieGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14192d" />
+      <stop offset="100%" stop-color="#0a0d18" />
+    </linearGradient>
+    <linearGradient id="rimCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+  </defs>
+
+  <!-- Night Sky & Ambient Glow -->
+  <rect width="800" height="600" fill="url(#skyGrad)" />
+  <rect width="800" height="600" fill="url(#cityGlow)" />
+
+  <!-- Subtle Distant City Skyline -->
+  <g fill="#0c1022" opacity="0.92">
+    <rect x="20" y="210" width="58" height="230" />
+    <rect x="90" y="165" width="44" height="275" />
+    <rect x="148" y="235" width="64" height="205" />
+    <rect x="230" y="140" width="52" height="300" />
+    <rect x="300" y="195" width="46" height="245" />
+    <rect x="465" y="150" width="60" height="290" />
+    <rect x="540" y="205" width="48" height="235" />
+    <rect x="605" y="130" width="68" height="310" />
+    <rect x="690" y="180" width="52" height="260" />
+    <rect x="752" y="225" width="40" height="215" />
+  </g>
+
+  <!-- City Window Lights -->
+  <g fill="#22d3ee" opacity="0.45">
+    <rect x="102" y="184" width="6" height="6" />
+    <rect x="116" y="184" width="6" height="6" />
+    <rect x="102" y="202" width="6" height="6" />
+    <rect x="242" y="160" width="8" height="4" />
+    <rect x="258" y="176" width="8" height="4" />
+    <rect x="622" y="152" width="8" height="5" />
+    <rect x="640" y="170" width="8" height="5" />
+    <rect x="706" y="198" width="6" height="6" />
+  </g>
+  <g fill="#f472b6" opacity="0.45">
+    <rect x="480" y="172" width="10" height="4" />
+    <rect x="480" y="190" width="10" height="4" />
+    <rect x="622" y="196" width="12" height="4" />
+    <rect x="314" y="216" width="6" height="6" />
+  </g>
+
+  <!-- Window Frame / Glass Divider -->
+  <line x1="0" y1="430" x2="800" y2="430" stroke="#22d3ee" stroke-opacity="0.22" stroke-width="2" />
+
+  <!-- Holographic Floating Security Panels -->
+  <g opacity="0.9">
+    <!-- Left Holo Panel -->
+    <rect x="72" y="110" width="175" height="108" rx="8" fill="#091324" fill-opacity="0.82" stroke="#22d3ee" stroke-opacity="0.55" stroke-width="1.5" />
+    <rect x="86" y="126" width="62" height="6" rx="3" fill="#22d3ee" opacity="0.85" />
+    <rect x="86" y="144" width="120" height="4" rx="2" fill="#94a3b8" opacity="0.45" />
+    <rect x="86" y="156" width="96" height="4" rx="2" fill="#94a3b8" opacity="0.35" />
+    <rect x="86" y="168" width="136" height="4" rx="2" fill="#a855f7" opacity="0.55" />
+    <circle cx="218" cy="186" r="14" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.7" />
+    <path d="M212 186l4 4 8-8" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" />
+
+    <!-- Right Holo Network Graph -->
+    <rect x="556" y="96" width="176" height="114" rx="8" fill="#0e1026" fill-opacity="0.82" stroke="#a855f7" stroke-opacity="0.6" stroke-width="1.5" />
+    <line x1="590" y1="145" x2="644" y2="128" stroke="#22d3ee" stroke-width="1.5" opacity="0.7" />
+    <line x1="644" y1="128" x2="698" y2="152" stroke="#a855f7" stroke-width="1.5" opacity="0.7" />
+    <line x1="590" y1="145" x2="635" y2="182" stroke="#f472b6" stroke-width="1.5" opacity="0.6" />
+    <line x1="635" y1="182" x2="698" y2="152" stroke="#22d3ee" stroke-width="1.5" opacity="0.7" />
+    <circle cx="590" cy="145" r="6" fill="#22d3ee" />
+    <circle cx="644" cy="128" r="7" fill="#a855f7" />
+    <circle cx="698" cy="152" r="6" fill="#22d3ee" />
+    <circle cx="635" cy="182" r="5" fill="#f472b6" />
+  </g>
+
+  <!-- Multi-Monitor Desk Setup -->
+  <!-- Left Monitor -->
+  <polygon points="155,255 315,245 315,380 155,375" fill="url(#screenCyan)" stroke="#22d3ee" stroke-opacity="0.75" stroke-width="2" />
+  <rect x="174" y="274" width="84" height="5" rx="2" fill="#22d3ee" opacity="0.75" />
+  <rect x="174" y="290" width="118" height="4" rx="2" fill="#94a3b8" opacity="0.45" />
+  <rect x="174" y="304" width="95" height="4" rx="2" fill="#a855f7" opacity="0.65" />
+  <rect x="174" y="318" width="110" height="4" rx="2" fill="#94a3b8" opacity="0.35" />
+
+  <!-- Right Monitor -->
+  <polygon points="485,245 645,255 645,375 485,380" fill="url(#screenCyan)" stroke="#a855f7" stroke-opacity="0.75" stroke-width="2" />
+  <path d="M565 275l28 11v18c0 16-11 30-28 35-17-5-28-19-28-35v-18l28-11z" fill="none" stroke="#22d3ee" stroke-width="2" />
+  <path d="M555 307l7 7 14-14" fill="none" stroke="#10b981" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Center Primary Monitor -->
+  <rect x="302" y="226" width="196" height="148" rx="8" fill="#091426" stroke="url(#rimCyan)" stroke-width="2.5" />
+  <rect x="318" y="246" width="70" height="6" rx="3" fill="#22d3ee" />
+  <rect x="318" y="264" width="142" height="5" rx="2.5" fill="#94a3b8" opacity="0.5" />
+  <rect x="318" y="278" width="118" height="5" rx="2.5" fill="#a855f7" opacity="0.7" />
+  <rect x="318" y="292" width="154" height="5" rx="2.5" fill="#94a3b8" opacity="0.4" />
+  <rect x="318" y="312" width="60" height="22" rx="4" fill="#22d3ee" fill-opacity="0.16" stroke="#22d3ee" stroke-width="1" />
+  <rect x="388" y="312" width="82" height="22" rx="4" fill="#a855f7" fill-opacity="0.16" stroke="#a855f7" stroke-width="1" />
+
+  <!-- Desk Surface -->
+  <polygon points="60,445 740,445 800,600 0,600" fill="#080b16" stroke="#22d3ee" stroke-opacity="0.25" stroke-width="1.5" />
+
+  <!-- Stylized Anime Character Silhouette (Back/Three-Quarter View at Workstation) -->
+  <!-- Shoulders & Dark Jacket -->
+  <path d="M292 600 C302 478, 336 430, 400 430 C464 430, 498 478, 508 600 Z" fill="url(#hoodieGrad)" stroke="url(#rimCyan)" stroke-width="2" />
+  <!-- Collar / Hood Accent -->
+  <path d="M352 442 Q400 470 448 442" fill="none" stroke="#22d3ee" stroke-width="2" opacity="0.65" />
+  <!-- Neck -->
+  <rect x="384" y="388" width="32" height="46" rx="10" fill="#c98e6b" />
+  <!-- Head & Anime-Styled Dark Hair -->
+  <ellipse cx="400" cy="356" rx="44" ry="48" fill="#121626" />
+  <!-- Hair Spikes & Cyan/Purple Rim Lighting -->
+  <path d="M354 352 C352 312, 382 292, 408 296 C434 300, 452 324, 446 358 C438 338, 422 328, 400 330 C380 332, 364 342, 354 352 Z" fill="#0b0e1a" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.5" />
+  <path d="M362 322 L346 308 L374 312 L386 292 L404 306 L426 292 L430 314 L452 316 L438 334" fill="#0b0e1a" stroke="#a855f7" stroke-opacity="0.55" stroke-width="1.4" stroke-linejoin="round" />
+
+  <!-- Subtle Desk Keyboard Glow -->
+  <polygon points="325,472 475,472 488,494 312,494" fill="#10182e" stroke="#22d3ee" stroke-opacity="0.6" stroke-width="1.2" />
+</svg>

@@ -1,0 +1,142 @@
+/* ==========================================================================
+   RESPONSIVE DESIGN – DESKTOP, LAPTOP, TABLET, MOBILE
+   ========================================================================== */
+
+@media (max-width: 1080px) {
+  .nav-sub {
+    display: none;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+  }
+
+  .origin-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wanted-poster {
+    max-width: 420px;
+  }
+
+  .mission-poster {
+    grid-template-columns: 1fr;
+  }
+
+  .islands-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .menu-toggle {
+    display: flex;
+  }
+
+  .grand-line-nav {
+    position: fixed;
+    top: 76px;
+    left: 0;
+    right: 0;
+    background: var(--bg-primary);
+    border-bottom: 2px solid var(--op-straw-gold);
+    padding: 1.25rem;
+    max-width: none;
+    transform: translateY(-120%);
+    opacity: 0;
+    visibility: hidden;
+    transition: transform var(--transition-med), opacity var(--transition-med), visibility var(--transition-med);
+    z-index: 990;
+  }
+
+  .grand-line-nav.is-open {
+    transform: translateY(0);
+    opacity: 1;
+    visibility: visible;
+  }
+
+  .route-track {
+    display: none;
+  }
+
+  .nav-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.65rem;
+  }
+
+  .nav-link {
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 0.55rem;
+    padding: 0.65rem 0.75rem;
+    background: var(--surface);
+    border: 1px solid var(--border-subtle);
+  }
+
+  .island-dot {
+    margin-bottom: 0;
+    flex-shrink: 0;
+  }
+
+  .nav-sub {
+    display: none;
+  }
+
+  .haki-selector {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .section {
+    padding: 4rem 0;
+  }
+
+  .hero {
+    padding: 3rem 0 4rem;
+  }
+
+  .sky-cloud {
+    display: none;
+  }
+
+  .devil-fruit-pedestal {
+    grid-template-columns: 1fr;
+    text-align: center;
+    justify-items: center;
+  }
+
+  .df-pedestal-header {
+    width: 100%;
+  }
+
+  .haki-selector,
+  .islands-grid,
+  .contact-grid,
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .haki-banner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-list {
+    grid-template-columns: 1fr;
+  }
+
+  .custom-cursor {
+    display: none;
+  }
+}
